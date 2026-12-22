@@ -1,0 +1,22 @@
+[package]
+name = "skyloom-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+bytemuck = "1.25.2"
+faer = "0.24.4"
+jpeg-encoder = "0.7.1"
+kamadak-exif = "0.6.2"
+las = { version = "0.11.3", features = ["laz-parallel"] }
+nalgebra = "0.35.0"
+png = "0.18.1"
+rayon = "1.12.0"
+rustc-hash = "2.1.5"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+skyloom-geo = { version = "0.1.0", path = "../skyloom-geo" }
+zune-core = "0.5.5"
+zune-jpeg = "0.5.17"

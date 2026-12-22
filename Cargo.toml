@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = ["crates/skyloom-geo", "crates/skyloom-engine", "crates/skyloom"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+debug = "line-tables-only"
+
+# Unit tests run real numerics; unoptimised they are ~50x slower.
+[profile.test]
+opt-level = 2
+[profile.dev]
+opt-level = 1
+[profile.dev.package."*"]
+opt-level = 3

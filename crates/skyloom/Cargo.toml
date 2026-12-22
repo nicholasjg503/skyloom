@@ -1,0 +1,38 @@
+[package]
+name = "skyloom"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+argon2 = "0.6.0"
+axum = { version = "0.8.9", features = ["multipart", "macros"] }
+base64 = "0.23.1"
+bytes = "1.12.2"
+chrono = "0.4.46"
+clap = { version = "4.6.10", features = ["derive", "env"] }
+futures-util = "0.3.34"
+hmac = "0.13.0"
+jpeg-encoder = "0.7.1"
+libc = "0.2.192"
+mime_guess = "2.0.5"
+png = "0.18.1"
+rand = "0.10.5"
+rayon = "1.12.0"
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "json", "multipart", "stream", "query"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+rust-embed = "8.14.0"
+rustc-hash = "2.1.5"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sha2 = "0.11.3"
+skyloom-engine = { version = "0.1.0", path = "../skyloom-engine" }
+skyloom-geo = { version = "0.1.0", path = "../skyloom-geo" }
+tokio = { version = "1.55.0", features = ["full"] }
+tokio-util = { version = "0.7.20", features = ["io"] }
+tower = { version = "0.5.3", features = ["util"] }
+tower-http = { version = "0.7.1", features = ["compression-gzip", "trace", "set-header", "fs", "normalize-path", "compression-gzip", "compression-br"] }
+uuid = { version = "1.29.3", features = ["v4", "serde"] }
+zip = "9.10.0"
+zune-jpeg = "0.5.17"
